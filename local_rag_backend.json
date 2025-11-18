@@ -1,0 +1,11 @@
+{
+  "id": "local_rag_backend",
+  "name": "local_rag_backend",
+  "description": "Local FastAPI RAG backend server",
+  "type": "openapi",
+  "auth": "none",
+  "api_base_url": "http://localhost:8000",
+  "openapi_spec_url": "/openapi.json",
+  "is_enabled": true,
+  "visibility": "private"
+}
